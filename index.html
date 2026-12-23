@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slot1</title>
+    <link rel="stylesheet" href="roll.css">
+</head>
+<body>
+    <div id="rolling">
+        <h1 id="clan">clanless</h1>
+        <button onclick="Roll()" id="roll">Roll</button>
+    </div>
+<div id="clans">
+    <h4 id="legendary">Legendary - 0.2%</h4>
+    <ul id="legendary">
+        <li>Otsutsuki</li>
+        <li>Gaara</li>
+        <li>Hyuga</li>
+        <li>Uchiha</li>
+    </ul>
+
+    <h4 id="epic">Epic - 2.8%</h4>
+    <ul id="epic">
+        <li>Lee</li>
+        <li>Senju</li>
+    </ul>
+
+    <h4 id="rare">Rare - 10%</h4>
+    <ul id="rare">
+        <li>Chinoike</li>
+        <li>Uzumaki</li>
+    </ul>
+
+    <h4 id="uncommon">Uncommon - 27%</h4>
+    <ul id="uncommon">
+        <li>Aburame</li>
+        <li>Hoshigaki</li>
+        <li>Zetsu</li>
+    </ul>
+
+    <h4 id="common">Common - 60%</h4>
+    <ul id="common">
+        <li>Haruno</li>
+        <li>Ayrui</li>
+        <li>Akimichi</li>
+    </ul>
+</div>
+<div id="information">
+    <h1>rolls: <h1 id="count"></h1></h1><br>
+    <h1 id="special">legendary pulls: <h1 id="legendarycount"></h1></h1>
+</div>
+    <script src="roll.js"></script>
+</body>
+</html>
